@@ -1,0 +1,42 @@
+name: chat_app
+description: "A Flutter chat app using Firebase (auth, Firestore, storage)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  #  Icônes iOS
+  cupertino_icons: ^1.0.8
+
+  #  Firebase (versions stables et compatibles)
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.4.10
+
+  #  Sélection d’image selon la plateforme
+  image_picker: ^1.2.0        # → Android / iOS
+  file_picker: ^8.1.2         # → Web / Desktop
+
+  #  Provider : gestion d’état (AuthViewModel, ChatViewModel)
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  #  Bonnes pratiques & vérifications
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  #  Images locales (placeholder par défaut)
+  assets:
+    - assets/avatar_placeholder.png

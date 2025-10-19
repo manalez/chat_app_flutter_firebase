@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "633387115890",
+    "project_id": "tpm2dev",
+    "storage_bucket": "tpm2dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633387115890:android:0c083764ae220cf94369eb",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0k3eaEJ4IgMpOQiL_Bjbo-LCXMN6jkZo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633387115890:android:d169a2856ee5bb2a4369eb",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0k3eaEJ4IgMpOQiL_Bjbo-LCXMN6jkZo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
